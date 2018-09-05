@@ -40,10 +40,21 @@ Database Schema
 | column name | data type | details                    |
 | --- | --- | --- |
 | id     | integer    | not null, primary key      |
-|spot_id| integer | not null|
-|user_id| integer| not null|
+|spot_id| integer | not null, foreign key|
+|user_id| integer| not null, foreign key|
 |check_in| datetime| not null|
 |check_out| datetime| not null|
 * index on [user_id, spot_id]
 
+**reviews**
 
+| column name | data type | details                    |
+| --- | --- | --- |
+| id     | integer    | not null, primary key      |
+| comment| string | not null|
+| rating| integer| not null|
+| user_id| integer| not null, foreign key|
+| spot_id| integer| not null, foreign key|
+| created_at| datetime| not null|
+| updated_at| datetime| not null|
+* index on [user_id, spot_id]
