@@ -1,7 +1,7 @@
 Welcome to the AppBnB wiki!
 
 
-[AppBnB]()
+[AppBnB Heroku]()
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
