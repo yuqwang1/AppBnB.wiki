@@ -32,7 +32,18 @@ Database Schema
 | bath| integer| not null, default: 1|
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
-*index on host_id
-*index on title, unique: true
+* index on host_id
+* index on title, unique: true
+
+**bookings** 
+
+| column name | data type | details                    |
+| --- | --- | --- |
+| id     | integer    | not null, primary key      |
+|spot_id| integer | not null|
+|user_id| integer| not null|
+|check_in| datetime| not null|
+|check_out| datetime| not null|
+* index on [user_id, spot_id]
 
 
