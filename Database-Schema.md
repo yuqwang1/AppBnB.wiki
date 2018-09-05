@@ -30,4 +30,9 @@ Database Schema
 | bedroom| integer| not null, default: 1|
 | beds| integer| not null, default: 1|
 | bath| integer| not null, default: 1|
+| created_at| datetime| not null|
+| updated_at| datetime| not null|
+*index on host_id
+*index on title, unique: true
+
 
