@@ -1,38 +1,36 @@
 Sample State
 
+entities:{
 
-{
-  entities: {
+
      spots: {
       1: {
         id: 1,
-        title: "Your NY Home"
-        details: "The house is owned by ..."
+        title: "Your NY Home",
+        details: "The house is owned by ...",
         booking_id: 1,
         review_id: 1,
         host_id: 5,
-        location: "42nd Street Grand Center Ave..."
+        location: "42nd Street Grand Center Ave...",
         cost: "$100 per day",
-        img_url: "http://www.hotel31.com/wp
-content/uploads/2016/08/home-b.jpg"
+        img_url: "http://www.hotel31.com/wpcontent/uploads/2016/08/home-b.jpg",
         bedroom: 2,
         beds: 2,
         bath: 3,
       },
       2: {
         id: 2,
-        title: "Second to Best Place in NY"
+        title: "Second to Best Place in NY",
         details: "Located in Long Island City...",
         booking_id: 2,
         review_id: 2,
         host_id: 7,
-location: "42nd Street Grand Center Ave..."
+        location: "38 th Street 5th Ave...",
+        img_url: "http://www.hotel31.com/wpcontent/uploads/2016/08/home-b.jpg",
         cost: "$100 per day",
-        img_url: "http://www.hotel31.com/wp
-content/uploads/2016/08/home-b.jpg"
-        bedroom: 2,
-        beds: 2,
-        bath: 3,
+        bedroom: 3,
+        beds: 3,
+        bath: 5,
       },
     },
 
@@ -93,5 +91,5 @@ content/uploads/2016/08/home-b.jpg"
     },
  
     session: { currentUserId: 2 }
-  }
+ 
 }
