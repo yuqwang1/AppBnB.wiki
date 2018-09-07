@@ -14,6 +14,9 @@ Frontend Routes and Components
     * `SessionForm`
 * `/signup`
     * `SessionForm`
+* `/users/:userId`
+    * `SpotIndex`
+       *`SpotIndexItem`
 * `/spots/new`
     * `SpotsForm`
 * `/spots/:spotId`
