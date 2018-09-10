@@ -10,7 +10,7 @@ Frontend Routes and Components
 
 * `/`
     * `homepage`
-* `login`
+* `/login`
     * `SessionForm`
 * `/signup`
     * `SessionForm`
@@ -23,13 +23,8 @@ Frontend Routes and Components
     * `SpotShow`
 * `/spots/:spotId/reviews/new`
     * `ReviewForm`
-* `/spots/spotId`
-    * `BookingDelete`
-* `/reviews/reviewId`
-    * `ReviewDelete`
 * `/spots/:spotId/bookings/new`
     * `BookingForm`
-* `/booking/bookingId`
-    * `BookingDelete`
+
 
 
