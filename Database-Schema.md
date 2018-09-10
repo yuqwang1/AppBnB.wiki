@@ -10,6 +10,7 @@ Database Schema
 | img_url| string | not null|
 | password_digest| string| not null|
 | session_token| string| not null, indexed, unique|
+| booking_id| integer| |
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
 * index on username, unique: true
@@ -31,6 +32,8 @@ Database Schema
 | bedrooms| integer| not null, default: 1|
 | beds| integer| not null, default: 1|
 | bath| integer| not null, default: 1|
+| booking_id| integer| |
+| review_id| integer| |
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
 * index on host_id
