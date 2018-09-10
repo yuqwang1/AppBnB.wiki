@@ -74,15 +74,22 @@ entities:{
         name: 'John'
         email: 'John@yahoo.com'
         img_url: 'https://dummy.link.com/pictures/hello'
+        booling_id: 2
       },
       5: {
         id: 5,
         name: 'Jack'
         email: 'Jack@gmail.com'
         img_url: 'https://dummy.link.com/pictures/world'
+        booking_id: 3
       },
     },
 
+    errors: {
+      login: ["Incorrect email/password combination"],
+      booking: ["Invalid Dates"]
+      reviews: ["Review comments cannot be blank"]
+    },
  
     errors: {
       login: ["Incorrect email/password combination"],
