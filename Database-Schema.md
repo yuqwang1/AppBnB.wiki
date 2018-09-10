@@ -23,12 +23,12 @@ Database Schema
 | title| string| not null|
 | details| text| not null|
 | host_id| integer| not null|
-| type of spot| string| not null|
+| spot_type| string| not null|
 | location| string| not null|
 | cost| integer| not null|
 | guests| integer| not null|
 | img_url| string| not null|
-| bedroom| integer| not null, default: 1|
+| bedrooms| integer| not null, default: 1|
 | beds| integer| not null, default: 1|
 | bath| integer| not null, default: 1|
 | created_at| datetime| not null|
