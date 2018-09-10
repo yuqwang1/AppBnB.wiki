@@ -85,10 +85,8 @@ entities:{
       },
     },
 
-    errors: {
-      login: ["Incorrect email/password combination"],
-      booking: ["Invalid Dates"]
-      reviews: ["Review comments cannot be blank"]
+    ui: {
+      loading: ture/false
     },
  
     errors: {
